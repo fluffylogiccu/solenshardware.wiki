@@ -15,6 +15,14 @@ The Solens hardware design consists of two subsystems, as detailed below.
   * Data is sent out (to external server) via a WiFi chipset
   * Other peripherals for timekeeping and environmental sensing
 
+#### Rev. A PCB
+
+![Rev. A top](https://raw.githubusercontent.com/wiki/fluffylogiccu/solenshardware/images/Solens.Rev.A.PCB.3D.top.png)
+
+![Rev. A bottom](https://raw.githubusercontent.com/wiki/fluffylogiccu/solenshardware/images/Solens.Rev.A.PCB.3D.bot.png)
+
+
+
 #### Hardware Brief
 
 See the Solens schematic (for the first hardware revision) at [solenshardware/Altium/Solens/Project Outputs for Solens/Solens_Schematic.pdf @ rev.A-EV1](https://github.com/fluffylogiccu/solenshardware/blob/rev.A-EV1/Altium/Solens/Project%20Outputs%20for%20Solens/Solens_Schematic.pdf).
