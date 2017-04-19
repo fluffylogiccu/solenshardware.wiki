@@ -15,14 +15,6 @@ The Solens hardware design consists of two subsystems, as detailed below.
   * Data is sent out (to external server) via a WiFi chipset
   * Other peripherals for timekeeping and environmental sensing
 
-#### Rev. A PCB
-
-![Rev. A top](https://raw.githubusercontent.com/wiki/fluffylogiccu/solenshardware/images/Solens.Rev.A.PCB.3D.top.png)
-
-![Rev. A bottom](https://raw.githubusercontent.com/wiki/fluffylogiccu/solenshardware/images/Solens.Rev.A.PCB.3D.bot.png)
-
-
-
 #### Hardware Brief
 
 See the Solens schematic (for the second hardware revision) at [solenshardware/Altium/Solens/Project Outputs for Solens/Solens_Schematic.pdf @ rev.B-EV2](https://github.com/fluffylogiccu/solenshardware/blob/rev.B-EV2/Altium/Solens/Project%20Outputs%20for%20Solens/Solens_Schematic.pdf).
@@ -47,3 +39,14 @@ We use a [Linear Tech LTC2943](http://cds.linear.com/docs/en/datasheet/2943fa.pd
 
 We use a [Linear Tech LT8608](http://cds.linear.com/docs/en/datasheet/8608fa.pdf) for regulating the 3.3 V needed by the rest of the system. The LT8608 is selected for its very low quiescent current of 2.5 uA and wide input voltage range (should the battery voltage change).
 
+#### Rev. B PCB
+
+![Rev. B top](https://raw.githubusercontent.com/wiki/fluffylogiccu/solenshardware/images/Solens.Rev.B.PCB.3D.top.png)
+
+![Rev. B bottom](https://raw.githubusercontent.com/wiki/fluffylogiccu/solenshardware/images/Solens.Rev.B.PCB.3D.bot.png)
+
+#### Rev. A PCB
+
+![Rev. A top](https://raw.githubusercontent.com/wiki/fluffylogiccu/solenshardware/images/Solens.Rev.A.PCB.3D.top.png)
+
+![Rev. A bottom](https://raw.githubusercontent.com/wiki/fluffylogiccu/solenshardware/images/Solens.Rev.A.PCB.3D.bot.png)
