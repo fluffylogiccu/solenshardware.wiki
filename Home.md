@@ -25,11 +25,19 @@ The Solens hardware design consists of two subsystems, as detailed below.
 
 #### Hardware Brief
 
-See the Solens schematic (for the first hardware revision) at [solenshardware/Altium/Solens/Project Outputs for Solens/Solens_Schematic.pdf @ rev.A-EV1](https://github.com/fluffylogiccu/solenshardware/blob/rev.A-EV1/Altium/Solens/Project%20Outputs%20for%20Solens/Solens_Schematic.pdf).
+See the Solens schematic (for the second hardware revision) at [solenshardware/Altium/Solens/Project Outputs for Solens/Solens_Schematic.pdf @ rev.B-EV2](https://github.com/fluffylogiccu/solenshardware/blob/rev.B-EV2/Altium/Solens/Project%20Outputs%20for%20Solens/Solens_Schematic.pdf).
+
+**Microcontroller**
+
+The primary processor is an [STMicroelectronics STM32F429ZIT6](http://www.st.com/content/st_com/en/products/microcontrollers/stm32-32-bit-arm-cortex-mcus/stm32f4-series/stm32f429-439/stm32f429zi.html) ARM Cortex-M4 microcontroller, with a [16 Mbit SDRAM (ISSI IS42S16400J-7TLI)](http://www.issi.com/WW/pdf/42-45S16400J.pdf) for storing captured images. The microcontroller has a digital camera interface (DCMI) that makes it easy to interface with parallel CMOS sensors, and an easy-to-use flexible memory controller (FMC).
+
+**Camera**
+
+The board is designed for an [Arducam OV5642 camera module](http://www.arducam.com/camera-modules/5mp-ov5642/) but can support other similar parallel interface camera interfaces with minimal firmware changes as long as the modules are electrically compatible. This is an inexpensive, high-resolution camera module with a wide-angle lens, and is easy to buy in small quantities.
 
 **Maximum power point controller/battery charger**
 
-We use a [Linear Tech LT3652](https://cds.linear.com/docs/en/datasheet/3652fe.pdf) which provides flexible input and output voltage tracking. The input voltage tracking is used for photovoltaic panel maximum power point tracking; the output voltage tracking is used to compensate for the temperature coefficient inherent in sealed lead-acid float voltage, for reliable charging. The LT3652 handles input voltages of 5 - 32 V and a charge current up to 2 A.
+We use a [Linear Tech LT3652](https://cds.linear.com/docs/en/datasheet/3652fe.pdf) which provides flexible input and output voltage tracking. The input voltage tracking is used for photovoltaic panel maximum power point tracking and is set by a potentiometer for compatibility with a wide range of panels; the output voltage tracking can be used to compensate for the temperature coefficient inherent in sealed lead-acid float voltage, for reliable charging. The LT3652 circuit is designed to charge 6 V sealed lead-acid batteries, and handles input voltages of 10 - 32 V and a charge current up to 2 A.
 
 **Fuel gauge**
 
